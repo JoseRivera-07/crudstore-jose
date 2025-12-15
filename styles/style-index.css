@@ -1,0 +1,41 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+
+
+
+/*-- BANNER DESCUENTOS --*/
+.promos{
+    width:auto ;
+    height: 28px;
+    background: #000000;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.message{
+    width: 351px;
+    height: 19px;
+    top: 5px;
+    position: absolute;
+    color: #FFFFFF;
+}
+.advice-dcto{
+    font-family: "Roboto", sans-serif;
+    position: relative;
+    text-align: center;
+}
+.link-sign{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+    color: #FFFFFF;
+}
