@@ -2,6 +2,7 @@
     margin:0px;
     padding:0px;
 }
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Lilita+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 
 
@@ -119,3 +120,147 @@
     border: none;
 
 }
+
+/* Card Initial */
+.initial-card{
+    width: auto;
+    height: 663px;
+    display: grid;
+    background-color: #F2F0F1;
+    display: grid;
+    grid-template-columns: 2fr auto ;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+}
+
+/* Left Column */
+.slogan{
+    font-family: "BBH Bartle", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 42px;
+    position: relative;
+    grid-column: 1;
+    grid-row: 1;
+    left: 40px;
+    margin-top: 70px;
+}
+
+.complement{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    text-align: justify;
+    position: relative;
+    grid-column: 1;
+    grid-row: 2;
+    left: 40px;
+    margin-top: 15px;
+}
+
+/* BUTTON FOR SHOP NOW*/
+.shop-now{
+    grid-column: 1;
+    grid-row: 2;
+    position: relative;
+    left: 40px;
+    background-color: #000000;
+    color: #FFFFFF;
+    width: 210px;
+    height: 52px;
+    border-radius: 62px;
+    border: none;
+    margin-top: 80px;
+}
+
+.butt{
+    text-decoration: none;
+    color: #FFFFFF;
+
+}
+
+.shp-n{
+    font-size: 16px;
+    font-weight: 100;
+
+}
+
+/* ESTADISTICS */
+
+.estadistics{
+    grid-column: 1;
+    grid-row: 2;
+    display: flex;
+    width: 597px;
+    height: 66px;
+    gap: 32px;
+    left: 40px;
+    position: relative;
+    margin-top: 140px;
+}
+
+.cont-est{
+    width: 149px;
+    height: 66px;
+}
+
+.number{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 4000;
+    font-size: 40px;
+    font-style: normal;
+}
+
+.add{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 0%;
+    color: #00000099;
+}
+
+.persons{
+    grid-column: 2;
+    grid-row: 1 / 4;
+    height: 663px;
+}
+
+.diamond1{
+    width: 104;
+    height: 104;
+    opacity: 1;
+    grid-column: 2;
+    grid-row: 1;
+    top: 20px;
+    position: relative;
+    top: 70px;
+    left: 370px;
+}
+
+.diamond2{
+    grid-column: 2;
+    grid-row: 1;
+    left: 70px;
+    position: relative;
+    top: 220px;
+
+}
+
+.cont-mrch{
+    grid-column: 1 / 3;
+    grid-row: 3;
+    height: 122px;
+    background-color: #000000;
+    position: relative;
+    margin-top: 100px;
+    display:flex;
+    gap: 10%;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.versace{width: 166.48px; height: 33.16px;}
+.zara{width: 91px; height: 38px;}
+.gucci{width: 156px; height: 36px;}
+.prada{width: 194px; height: 32px;}
+.calvin{width:206.79px; height:33.35px;}
