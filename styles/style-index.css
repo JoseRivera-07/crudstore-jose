@@ -1,14 +1,11 @@
-*{
-    margin:0px;
-    padding:0px;
+* {
+    margin: 0px;
+    padding: 0px;
 }
-@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Lilita+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
-
-
 
 /*-- BANNER DESCUENTOS --*/
-.promos{
-    width:auto ;
+.promos {
+    width: auto;
     height: 28px;
     background: #000000;
     position: relative;
@@ -16,19 +13,22 @@
     align-items: center;
     justify-content: center;
 }
-.message{
+
+.message {
     width: 351px;
     height: 19px;
     top: 5px;
     position: absolute;
     color: #FFFFFF;
 }
-.advice-dcto{
+
+.advice-dcto {
     font-family: "Roboto", sans-serif;
     position: relative;
     text-align: center;
 }
-.link-sign{
+
+.link-sign {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     font-weight: 500;
     font-style: Medium;
@@ -44,7 +44,7 @@
 /* HEADER AND NAV BAR*/
 
 /* HEADER SETTINGS */
-.cont-nav{
+.cont-nav {
     position: relative;
     background-color: #FFFFFF;
     width: auto;
@@ -57,28 +57,29 @@
 
 /* HEADER SETTINGS -- TITLE H1*/
 
-.crudstore{
-  font-family: "BBH Bartle", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-  font-size: 20px;    
+.crudstore {
+    font-family: "BBH Bartle", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
 }
 
 /* HEADER SETTINGS -- NAVBAR*/
-.navegator{
+.navegator {
     display: flex;
     gap: 30px;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     font-weight: 500;
 }
-.item{
+
+.item {
     text-decoration: none;
     color: #000000;
 }
 
 /* SEARCH BAR */
 /* Contenedor del buscador */
-.search-box{
+.search-box {
     width: 380px;
     height: 45px;
     background-color: #f3f3f3;
@@ -86,11 +87,12 @@
     display: flex;
     align-items: center;
     padding: 0 15px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+    
 }
 
 /* Ícono */
-.icon{
+.icon {
     width: 16px;
     height: 16px;
     margin-right: 10px;
@@ -98,7 +100,7 @@
 }
 
 /* Input */
-.search-box input{
+.search-box input {
     border: none;
     outline: none;
     background: transparent;
@@ -108,12 +110,12 @@
 }
 
 /* Placeholder */
-.search-box input::placeholder{
+.search-box input::placeholder {
     color: #999;
 }
 
 /* BOTONES ICONO */
-.cont-icons{
+.cont-icons {
     width: auto;
     position: relative;
     gap: 14px;
@@ -122,18 +124,18 @@
 }
 
 /* Card Initial */
-.initial-card{
+.initial-card {
     width: auto;
     height: 663px;
     display: grid;
     background-color: #F2F0F1;
     display: grid;
-    grid-template-columns: 2fr auto ;
+    grid-template-columns: 2fr auto;
     grid-template-rows: 1fr 1fr 1fr 1fr;
 }
 
 /* Left Column */
-.slogan{
+.slogan {
     font-family: "BBH Bartle", sans-serif;
     font-weight: 400;
     font-style: normal;
@@ -145,7 +147,7 @@
     margin-top: 70px;
 }
 
-.complement{
+.complement {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 15px;
     text-align: justify;
@@ -157,7 +159,7 @@
 }
 
 /* BUTTON FOR SHOP NOW*/
-.shop-now{
+.shop-now {
     grid-column: 1;
     grid-row: 2;
     position: relative;
@@ -171,13 +173,13 @@
     margin-top: 80px;
 }
 
-.butt{
+.butt {
     text-decoration: none;
     color: #FFFFFF;
 
 }
 
-.shp-n{
+.shp-n {
     font-size: 16px;
     font-weight: 100;
 
@@ -185,7 +187,7 @@
 
 /* ESTADISTICS */
 
-.estadistics{
+.estadistics {
     grid-column: 1;
     grid-row: 2;
     display: flex;
@@ -197,19 +199,19 @@
     margin-top: 140px;
 }
 
-.cont-est{
+.cont-est {
     width: 149px;
     height: 66px;
 }
 
-.number{
+.number {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     font-weight: 4000;
     font-size: 40px;
     font-style: normal;
 }
 
-.add{
+.add {
     font-size: 16px;
     font-family: Arial, Helvetica, sans-serif;
     font-weight: 400;
@@ -218,13 +220,14 @@
     color: #00000099;
 }
 
-.persons{
+.persons {
     grid-column: 2;
     grid-row: 1 / 4;
     height: 663px;
+
 }
 
-.diamond1{
+.diamond1 {
     width: 104;
     height: 104;
     opacity: 1;
@@ -236,7 +239,7 @@
     left: 370px;
 }
 
-.diamond2{
+.diamond2 {
     grid-column: 2;
     grid-row: 1;
     left: 70px;
@@ -245,22 +248,173 @@
 
 }
 
-.cont-mrch{
+.cont-mrch {
     grid-column: 1 / 3;
     grid-row: 3;
     height: 122px;
     background-color: #000000;
     position: relative;
     margin-top: 100px;
-    display:flex;
-    gap: 10%;
+    display: flex;
+    gap: 5%;
     justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
 
 }
 
-.versace{width: 166.48px; height: 33.16px;}
-.zara{width: 91px; height: 38px;}
-.gucci{width: 156px; height: 36px;}
-.prada{width: 194px; height: 32px;}
-.calvin{width:206.79px; height:33.35px;}
+.versace {
+    width: 166.48px;
+    height: 33.16px;
+}
+
+.zara {
+    width: 91px;
+    height: 38px;
+}
+
+.gucci {
+    width: 156px;
+    height: 36px;
+}
+
+.prada {
+    width: 194px;
+    height: 32px;
+}
+
+.calvin {
+    width: 206.79px;
+    height: 33.35px;
+}
+
+/* NEW ARRIVALS */
+
+.nw-a {
+    position: relative;
+    text-align: center;
+    font-size: 48px;
+    top: 90px;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 800;
+}
+
+.line1 {
+    display: flex;
+    width: auto;
+    height: auto;
+    margin-top: 150px;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.cont-prenda {
+    width: 295px;
+    height: 298px;
+    border-radius: 20px;
+    background-color: #F0EEED;
+}
+
+.prenda{
+    width: 294px;
+    height: 297px;
+    border-radius: 20px;
+}
+
+.ref{
+    position: relative;
+    font-family:"Lilita One", sans-serif;
+    font-weight: 400;
+    font-size:20px;
+    margin-top: 10px;
+}
+
+.calificacion{
+    width: 150px;
+    height: 18.49px;
+    margin-top: 10px;
+}
+
+.price{
+    font-family: "Lilita One", sans-serif;
+    font-weight: 300;
+    font-size: 24px;
+    top: 20px;
+}
+
+.prices{
+    display: flex;
+    gap: 5px;
+}
+
+.old-p{
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-decoration:line-through;
+    color: #00000066;
+}
+
+.cont-dcto{
+    width: fixed(58px);
+    height: fixed(28px);
+    border-radius: 62px;
+    padding: 6px 14px 6px 14px;
+    gap: 12px;
+    background: #FF33331A;
+}
+
+.dcto{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 560;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FF3333;
+}
+
+.cont-boton{
+    display:flex;
+    justify-content: center;
+    position:relative;
+    margin-top: 50px;
+}
+
+.view-all{
+    width: 218px;
+    height: 52px;
+    top: 1548px;
+    left: 611px;
+    border-radius: 62px;
+    border-width: 1px;
+    padding-top: 16px;
+    padding-right: 54px;
+    padding-bottom: 16px;
+    padding-left: 54px;
+    opacity: 1;
+    background-color: #FFFFFF;
+    border: 1px solid #0000001A;
+}
+
+.v-a{
+    font-family: "Satoshi", sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+}
+
+.line{
+    position: relative;
+    width: 1240.0000000000048;
+    height: 0px;
+    margin-top: 64px;
+    left: 100px;
+    border-width: 1px;
+    opacity: 1;
+    border: 1px solid #0000001A
+
+}
